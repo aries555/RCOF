@@ -108,20 +108,7 @@ Clustering performance (**ACC / NMI / PUR**, %) across four multi-view benchmark
 
 | Imbalance Ratio | HandWritten | Fashion | Hdigit | Scene15 |
 | :---: | :---: | :---: | :---: | :---: |
-| **$R = 0.05$** | 86.86 / 89.26 / 95.90 | 92.50 / 93.31 / 93.50 | 99.22 / 97.70 / 99.22 | 37.96 / 42.30 / 49.87 |
-| **$R = 0.1$** | 94.00 / 91.89 / 95.91 | 94.33 / 95.57 / 94.33 | 99.40 / 98.18 / 99.40 | 39.01 / 40.83 / 47.86 |
-| **$R = 0.3$** | 98.08 / 95.53 / 98.08 | 98.92 / 97.52 / 98.92 | 99.51 / 98.47 / 99.51 | 40.37 / 41.29 / 42.56 |
-| **$R = 0.7$** | 97.71 / 94.79 / 97.71 | 98.92 / 97.47 / 98.92 | 99.59 / 98.76 / 99.59 | 41.48 / 44.24 / 46.39 |
-
-## Citation
-
-If you find this repository helpful in your research, please consider citing our paper:
-
-```bibtex
-@article{hou2026rcof,
-  title   = {A Rarity- and Confidence-Guided Oversampling Framework for Imbalanced Multi-view Clustering},
-  author  = {Hou, Shudong and Cheng, Xiaopeng and Ma, Jiacheng and Chen, Feng},
-  journal = {Pattern Analysis and Applications},
-  year    = {2026}
-}
-```
+| **$R = 0.05$** | 86.86 / 89.26 / 95.90 | 92.50 / 93.31 / 93.50 | 99.22 / 97.70 / 99.22 | 37.96 / 42.30 / 42.87 |
+| **$R = 0.1$** | 94.00 / 91.89 / 95.91 | 94.33 / 95.57 / 94.33 | 99.40 / 98.18 / 99.40 | 39.01 / 42.83 / 43.86 |
+| **$R = 0.3$** | 97.71 / 94.79 / 97.71 | 98.92 / 97.52 / 98.92 | 99.51 / 98.47 / 99.51 | 40.37 / 43.29 / 44.56 |
+| **$R = 0.7$** | 98.08 / 95.53 / 98.08 | 98.94 / 97.53 / 98.94 | 99.69 / 99.06 / 99.69 | 41.48 / 44.24 / 46.39 |
