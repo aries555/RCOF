@@ -8,7 +8,7 @@ Official PyTorch implementation of **A Rarity- and Confidence-Guided Oversamplin
 
 ## Overview
 
-Prevailing deep multi-view clustering (MVC) methods implicitly assume balanced cluster distributions. Under severe class imbalance, uniform cluster-size regularization triggers prior–regularization conflict, causing majority clusters to absorb minority clusters and degrading cross-view semantic consistency.
+Prevailing deep multi-view clustering (DMVC) methods implicitly assume balanced cluster distributions. Under severe class imbalance, uniform cluster-size regularization triggers prior–regularization conflict, causing majority clusters to absorb minority clusters and degrading cross-view semantic consistency.
 
 **RCOF** addresses class-imbalanced multi-view clustering in a fully unsupervised manner through three sequential stages:
 
@@ -62,7 +62,7 @@ Place the multi-view `.mat` benchmark datasets inside the `./data/` directory (b
 
 ## Quick Start
 
-Run RCOF on a single dataset with a specified imbalance ratio $R = n_{\min} / n_{\max}$ (e.g., `0.05`, `0.1`, `0.3`, `0.7`):
+Run RCOF on a single dataset with a specified imbalance retention ratio $R = \rho_{\min} / \rho_{\max}$ (equaling $n_{\min} / n_{\max}$ on originally balanced benchmarks; e.g., `0.05`, `0.1`, `0.3`, `0.7`):
 
 ```bash
 # HandWritten under severe imbalance (R = 0.1)
@@ -92,7 +92,7 @@ python main.py \
 
 | Argument | Paper Symbol | Default | Description |
 | :--- | :---: | :---: | :--- |
-| `--imbalance-ratio` | $R$ | `0.1` | Imbalance retention ratio $n_{\min} / n_{\max}$ |
+| `--imbalance-ratio` | $R$ | `0.1` | Imbalance retention ratio $\rho_{\min} / \rho_{\max}$ |
 | `--lambda1` | $\lambda_1$ | dataset preset | Cross-view consistency weight ($\mathcal{L}_{\text{INS}} + \mathcal{L}_{\text{CLU}}$) |
 | `--lambda2` | $\lambda_2$ | dataset preset | Evidential calibration & self-training weight ($\mathcal{L}_{\text{EDL}} + \mathcal{L}_{\text{DC}} + \mathcal{L}_{\text{ST}}$) |
 | `--k-neighbors` | $k_{\text{nn}}$ | `5` | Core neighborhood size for structural rarity & interpolation |
